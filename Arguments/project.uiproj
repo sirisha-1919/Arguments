@@ -1,0 +1,6 @@
+{
+  "Name": "Arguments",
+  "ProjectType": "Process",
+  "Description": "Example of Arguments",
+  "MainFile": "Main.xaml"
+}
